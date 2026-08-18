@@ -1,0 +1,16 @@
+Skill,Demand_Count,Avg_Salary_USD
+python,157,118458.33
+javascript,116,89351.89
+react,107,117238.46
+typescript,83,102512.5
+git,59,69750.0
+sql,51,124424.67
+java,51,96609.6
+postgres,40,144350.0
+go,33,115190.48
+aws,32,129210.0
+docker,32,114525.0
+linux,28,83625.0
+node,24,113333.33
+kubernetes,7,145866.67
+rust,4,113333.33
